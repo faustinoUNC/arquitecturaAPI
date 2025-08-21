@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "QnXOCR+R2TM=",
+  "success": true,
+  "projectFilePath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.EventBus/Core.Application.EventBus.csproj",
+  "expectedPackageFiles": [
+    "/Users/fausti/.nuget/packages/newtonsoft.json/13.0.3/newtonsoft.json.13.0.3.nupkg.sha512",
+    "/Users/fausti/.nuget/packages/microsoft.netcore.app.ref/8.0.17/microsoft.netcore.app.ref.8.0.17.nupkg.sha512",
+    "/Users/fausti/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.17/microsoft.aspnetcore.app.ref.8.0.17.nupkg.sha512"
+  ],
+  "logs": []
+}

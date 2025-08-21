@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "yEtk44iNZKA=",
+  "success": true,
+  "projectFilePath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.Repositories/Core.Application.Repositories.csproj",
+  "expectedPackageFiles": [
+    "/Users/fausti/.nuget/packages/microsoft.netcore.app.ref/8.0.17/microsoft.netcore.app.ref.8.0.17.nupkg.sha512",
+    "/Users/fausti/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.17/microsoft.aspnetcore.app.ref.8.0.17.nupkg.sha512"
+  ],
+  "logs": []
+}

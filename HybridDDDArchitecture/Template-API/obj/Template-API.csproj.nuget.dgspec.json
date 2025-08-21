@@ -1,0 +1,1172 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Template-API/Template-API.csproj": {}
+  },
+  "projects": {
+    "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Application/Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Application/Application.csproj",
+        "projectName": "Application",
+        "projectPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Application/Application.csproj",
+        "packagesPath": "/Users/fausti/.nuget/packages/",
+        "outputPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Application/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/fausti/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.Adapters/Core.Application.Adapters.Http.csproj": {
+                "projectPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.Adapters/Core.Application.Adapters.Http.csproj"
+              },
+              "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.ComandQueryBus/Core.Application.ComandQueryBus.csproj": {
+                "projectPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.ComandQueryBus/Core.Application.ComandQueryBus.csproj"
+              },
+              "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.EventBus/Core.Application.EventBus.csproj": {
+                "projectPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.EventBus/Core.Application.EventBus.csproj"
+              },
+              "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.Mapping/Core.Application.Mapping.csproj": {
+                "projectPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.Mapping/Core.Application.Mapping.csproj"
+              },
+              "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.Repositories/Core.Application.Repositories.csproj": {
+                "projectPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.Repositories/Core.Application.Repositories.csproj"
+              },
+              "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Domain/Domain.csproj": {
+                "projectPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Domain/Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[9.0.8, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.17, 8.0.17]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.17, 8.0.17]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.301/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.Adapters/Core.Application.Adapters.Http.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.Adapters/Core.Application.Adapters.Http.csproj",
+        "projectName": "Core.Application.Adapters.Http",
+        "projectPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.Adapters/Core.Application.Adapters.Http.csproj",
+        "packagesPath": "/Users/fausti/.nuget/packages/",
+        "outputPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.Adapters/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/fausti/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.17, 8.0.17]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.17, 8.0.17]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.301/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.ComandQueryBus/Core.Application.ComandQueryBus.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.ComandQueryBus/Core.Application.ComandQueryBus.csproj",
+        "projectName": "Core.Application.ComandQueryBus",
+        "projectPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.ComandQueryBus/Core.Application.ComandQueryBus.csproj",
+        "packagesPath": "/Users/fausti/.nuget/packages/",
+        "outputPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.ComandQueryBus/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/fausti/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "MediatR": {
+              "target": "Package",
+              "version": "[13.0.0, )"
+            },
+            "Microsoft.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[9.0.8, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.17, 8.0.17]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.17, 8.0.17]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.301/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.EventBus/Core.Application.EventBus.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.EventBus/Core.Application.EventBus.csproj",
+        "projectName": "Core.Application.EventBus",
+        "projectPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.EventBus/Core.Application.EventBus.csproj",
+        "packagesPath": "/Users/fausti/.nuget/packages/",
+        "outputPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.EventBus/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/fausti/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.3, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.17, 8.0.17]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.17, 8.0.17]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.301/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.Mapping/Core.Application.Mapping.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.Mapping/Core.Application.Mapping.csproj",
+        "projectName": "Core.Application.Mapping",
+        "projectPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.Mapping/Core.Application.Mapping.csproj",
+        "packagesPath": "/Users/fausti/.nuget/packages/",
+        "outputPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.Mapping/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/fausti/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Domain/Core.Domain.csproj": {
+                "projectPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Domain/Core.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "AutoMapper": {
+              "target": "Package",
+              "version": "[15.0.1, )"
+            },
+            "Microsoft.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[9.0.8, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.17, 8.0.17]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.17, 8.0.17]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.301/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.Repositories/Core.Application.Repositories.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.Repositories/Core.Application.Repositories.csproj",
+        "projectName": "Core.Application.Repositories",
+        "projectPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.Repositories/Core.Application.Repositories.csproj",
+        "packagesPath": "/Users/fausti/.nuget/packages/",
+        "outputPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.Repositories/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/fausti/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.17, 8.0.17]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.17, 8.0.17]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.301/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Domain/Core.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Domain/Core.Domain.csproj",
+        "projectName": "Core.Domain",
+        "projectPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Domain/Core.Domain.csproj",
+        "packagesPath": "/Users/fausti/.nuget/packages/",
+        "outputPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Domain/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/fausti/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "FluentValidation": {
+              "target": "Package",
+              "version": "[12.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.17, 8.0.17]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.17, 8.0.17]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.301/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Infraestructure.Adapters.Http/Core.Infraestructure.Adapters.Http.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Infraestructure.Adapters.Http/Core.Infraestructure.Adapters.Http.csproj",
+        "projectName": "Core.Infraestructure.Adapters.Http",
+        "projectPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Infraestructure.Adapters.Http/Core.Infraestructure.Adapters.Http.csproj",
+        "packagesPath": "/Users/fausti/.nuget/packages/",
+        "outputPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Infraestructure.Adapters.Http/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/fausti/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.Adapters/Core.Application.Adapters.Http.csproj": {
+                "projectPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.Adapters/Core.Application.Adapters.Http.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Extensions.Logging.Abstractions": {
+              "target": "Package",
+              "version": "[9.0.8, )"
+            },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.3, )"
+            },
+            "Polly": {
+              "target": "Package",
+              "version": "[8.6.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.17, 8.0.17]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.17, 8.0.17]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.301/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Infraestructure.EventBus.RabbitMq/Core.Infraestructure.EventBus.RabbitMq.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Infraestructure.EventBus.RabbitMq/Core.Infraestructure.EventBus.RabbitMq.csproj",
+        "projectName": "Core.Infraestructure.EventBus.RabbitMq",
+        "projectPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Infraestructure.EventBus.RabbitMq/Core.Infraestructure.EventBus.RabbitMq.csproj",
+        "packagesPath": "/Users/fausti/.nuget/packages/",
+        "outputPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Infraestructure.EventBus.RabbitMq/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/fausti/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.EventBus/Core.Application.EventBus.csproj": {
+                "projectPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.EventBus/Core.Application.EventBus.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Extensions.Configuration.Abstractions": {
+              "target": "Package",
+              "version": "[9.0.8, )"
+            },
+            "Microsoft.Extensions.Configuration.Binder": {
+              "target": "Package",
+              "version": "[9.0.8, )"
+            },
+            "Microsoft.Extensions.DependencyInjection": {
+              "target": "Package",
+              "version": "[9.0.8, )"
+            },
+            "Microsoft.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[9.0.8, )"
+            },
+            "Microsoft.Extensions.Logging.Abstractions": {
+              "target": "Package",
+              "version": "[9.0.8, )"
+            },
+            "Microsoft.Extensions.Options.ConfigurationExtensions": {
+              "target": "Package",
+              "version": "[9.0.8, )"
+            },
+            "Polly": {
+              "target": "Package",
+              "version": "[8.6.2, )"
+            },
+            "RabbitMQ.Client": {
+              "target": "Package",
+              "version": "[6.8.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.17, 8.0.17]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.17, 8.0.17]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.301/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Infraestructure.Repositories.MongoDb/Core.Infraestructure.Repositories.MongoDb.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Infraestructure.Repositories.MongoDb/Core.Infraestructure.Repositories.MongoDb.csproj",
+        "projectName": "Core.Infraestructure.Repositories.MongoDb",
+        "projectPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Infraestructure.Repositories.MongoDb/Core.Infraestructure.Repositories.MongoDb.csproj",
+        "packagesPath": "/Users/fausti/.nuget/packages/",
+        "outputPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Infraestructure.Repositories.MongoDb/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/fausti/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.Repositories/Core.Application.Repositories.csproj": {
+                "projectPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.Repositories/Core.Application.Repositories.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "MongoDB.Driver": {
+              "target": "Package",
+              "version": "[3.4.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.17, 8.0.17]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.17, 8.0.17]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.301/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Infraestructure.Repositories.Sql/Core.Infraestructure.Repositories.Sql.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Infraestructure.Repositories.Sql/Core.Infraestructure.Repositories.Sql.csproj",
+        "projectName": "Core.Infraestructure.Repositories.Sql",
+        "projectPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Infraestructure.Repositories.Sql/Core.Infraestructure.Repositories.Sql.csproj",
+        "packagesPath": "/Users/fausti/.nuget/packages/",
+        "outputPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Infraestructure.Repositories.Sql/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/fausti/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.Repositories/Core.Application.Repositories.csproj": {
+                "projectPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Application.Repositories/Core.Application.Repositories.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[9.0.8, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.17, 8.0.17]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.17, 8.0.17]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.301/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Domain/Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Domain/Domain.csproj",
+        "projectName": "Domain",
+        "projectPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Domain/Domain.csproj",
+        "packagesPath": "/Users/fausti/.nuget/packages/",
+        "outputPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Domain/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/fausti/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Domain/Core.Domain.csproj": {
+                "projectPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Domain/Core.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.17, 8.0.17]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.17, 8.0.17]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.301/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Infrastructure/Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Infrastructure/Infrastructure.csproj",
+        "projectName": "Infrastructure",
+        "projectPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Infrastructure/Infrastructure.csproj",
+        "packagesPath": "/Users/fausti/.nuget/packages/",
+        "outputPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Infrastructure/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/fausti/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Application/Application.csproj": {
+                "projectPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Application/Application.csproj"
+              },
+              "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Infraestructure.Adapters.Http/Core.Infraestructure.Adapters.Http.csproj": {
+                "projectPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Infraestructure.Adapters.Http/Core.Infraestructure.Adapters.Http.csproj"
+              },
+              "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Infraestructure.EventBus.RabbitMq/Core.Infraestructure.EventBus.RabbitMq.csproj": {
+                "projectPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Infraestructure.EventBus.RabbitMq/Core.Infraestructure.EventBus.RabbitMq.csproj"
+              },
+              "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Infraestructure.Repositories.MongoDb/Core.Infraestructure.Repositories.MongoDb.csproj": {
+                "projectPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Infraestructure.Repositories.MongoDb/Core.Infraestructure.Repositories.MongoDb.csproj"
+              },
+              "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Infraestructure.Repositories.Sql/Core.Infraestructure.Repositories.Sql.csproj": {
+                "projectPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Core.Infraestructure.Repositories.Sql/Core.Infraestructure.Repositories.Sql.csproj"
+              },
+              "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Domain/Domain.csproj": {
+                "projectPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Domain/Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.8, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.17, 8.0.17]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.17, 8.0.17]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.301/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Template-API/Template-API.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Template-API/Template-API.csproj",
+        "projectName": "Template-API",
+        "projectPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Template-API/Template-API.csproj",
+        "packagesPath": "/Users/fausti/.nuget/packages/",
+        "outputPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Template-API/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/fausti/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Application/Application.csproj": {
+                "projectPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Application/Application.csproj"
+              },
+              "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Infrastructure/Infrastructure.csproj": {
+                "projectPath": "/Users/fausti/programacion/arquitecturaAPI/HybridDDDArchitecture/Infrastructure/Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.8, )"
+            },
+            "Microsoft.VisualStudio.Azure.Containers.Tools.Targets": {
+              "target": "Package",
+              "version": "[1.22.1, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[9.0.3, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.17, 8.0.17]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Host.osx-arm64",
+              "version": "[8.0.17, 8.0.17]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.17, 8.0.17]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.301/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
